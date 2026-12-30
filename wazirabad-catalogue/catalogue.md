@@ -4,62 +4,141 @@
 **Status:** Draft catalogue for export inquiries. Company name, contact details, product photos, prices and MOQs to be added before sending to customers.
 
 > Prices are quoted on request (FOB / EXW), depending on steel, size, finish, packaging and quantity. Custom designs, private label and OEM orders can be discussed.
+> Items marked "confirm availability" must be checked with the workshop/supplier before quoting a buyer.
 
-## 1. Kitchen Knives
+## 1. Professional Kitchen Knives
 - Chef knife
+- Santoku knife
 - Utility knife
 - Paring knife
+- Peeling knife
 - Bread knife
 - Carving knife
-- Butcher knife
+- Steak knife
+- Butcher / boucher knife
 - Cleaver
+- Kitchen chopper
+- Mincing knife
 - Boning knife
 - Fish knife / fillet knife
-- Knife sets with block or gift box
+- Cheese knife
+- Butter knife
+- Fruit knife
+- Vegetable / cutting knife
+- Damascus steel chef knife
+- Damascus kitchen knife sets
+- Knife sets with wooden block
+- Knife sets in gift box
 
-Options to confirm per model: blade length, steel type, handle material, finish, packaging.
+Options per model: blade length, steel type, handle material, finish, packaging.
 
-## 2. Table Cutlery & Flatware
-- Table spoon, dessert spoon, teaspoon
-- Table fork, dessert fork
+## 2. Table Cutlery & Stainless Steel Flatware
+- Table spoon
+- Dessert spoon
+- Tea spoon
+- Soup spoon
+- Rice spoon
+- Serving spoon / serving curry spoon / serving rice spoon
+- Table fork
+- Dessert fork
+- Fruit fork
 - Table knife
-- Serving spoon, ladle, skimmer
+- Steak knife
+- Butter knife
+- Fish knife
+- Ladle
+- Skimmer
 - Cake server
 - Sugar tongs
+- Salad servers
 - Complete flatware sets (12 / 24 / 36 / 72 pieces)
+- PVD gold / coloured finish flatware (confirm availability)
 
-Options to confirm per model: stainless grade, thickness, mirror/satin finish, set packing.
+Options per model: stainless grade (e.g. 18/8), thickness, mirror/satin finish, set packing.
 
-## 3. Hunting & Outdoor Knives
+## 3. Hunting, Outdoor & Sporting Knives
 - Hunting knife
 - Skinning knife
 - Bowie knife
-- Dagger
-- Pocket knife / folding knife
-- Damascus steel knife
-- Knife with leather sheath
+- Tracker knife
+- Bushcraft knife
+- Camping knife
+- Sporting knife
+- Survival knife (confirm availability)
+- Medieval knife
+- Handmade / custom knife
+- Collectible / decorative knife
+- Damascus steel hunting knife
+- Fixed-blade knife with leather sheath
 
-Options to confirm per model: steel (stainless / D2 / J2 / Damascus), blade length, handle (wood / bone / micarta / resin), sheath type.
+Options per model: steel (stainless / carbon / D2 / J2 / Damascus), blade length, handle (wood / bone / micarta / resin / G10), sheath type.
 
-## 4. Swords & Decorative Blades
+## 4. Pocket, Folding & Pen Knives
+- Pocket knife
+- Folding knife
+- Pen knife
+- Laguiole-style knife
+- Damascus folding knife
+- Keychain knife / keychain dagger
+
+## 5. Daggers
+- Damascus steel dagger
+- Stainless steel dagger
+- Khanjar
+- Ceremonial dagger
+- Jewelled / decorative dagger
+- Kirpan (confirm availability)
+
+## 6. Swords
 - Fantasy sword
 - Ornamental / decorative sword
 - Historical replica sword
 - Katana-style sword
 - Short sword
+- Damascus steel sword
+- Stainless steel sword
 
 Note: Sword and dagger import rules differ by country. Buyer must confirm import is legal in the destination country before ordering.
 
-## 5. Axes & Tools
-- Axe / hatchet
+## 7. Axes & Heavy Blades
+- Axe
+- Hatchet
+- Damascus steel axe
+- Khukri
+- Machete (confirm availability)
+
+## 8. Scissors, Razors & Grooming (confirm availability per item)
 - Kitchen scissors
 - Tailor scissors
 - General-purpose scissors
+- Manicure sets
+- Manicure / nail clips
+- Razors
+- Razor blades
 
-## 6. Stainless Steel Utensils & Kitchen Tools
+## 9. Kitchenware, Utensils & Gadgets
+- Stainless steel utensils
 - Serving utensils
 - Kitchen gadgets and tools
-- Stainless steel utensils
+- Pots and pans (Wazirabad / Gujranwala cluster)
+- Cooking utensils
+
+## 10. Accessories, Parts & OEM
+- Leather sheaths
+- Knife handles (base metal / wood)
+- Knife blades / blanks
+- Knife sharpeners
+- Paper knife
+- Letter opener
+- Gift boxes and custom packaging
+- Private label / OEM manufacturing
+
+## Reference HS Codes (for export discussion only — confirm with customs agent)
+- 8211 — Knives with cutting blades, sets of table knives, blades and handles
+- 8213 — Scissors and blades
+- 8214 — Other cutlery articles, manicure sets, paper knives, sharpeners
+- 8215 — Spoons, forks, ladles, skimmers, cake servers, fish knives, butter knives, sugar tongs
+- 9307 — Swords, cutlasses, bayonets, lances and similar arms
 
 ## Product Sheet Template (one per model)
 
@@ -89,3 +168,7 @@ Note: Sword and dagger import rules differ by country. Buyer must confirm import
 - WhatsApp: To be added
 - Email: To be added
 - City: Wazirabad, Pakistan
+
+## Sources used for category list
+- Pakistan Cutlery & Stainless Utensils Manufacturers & Exporters Association (PCSUMEA), Wazirabad — pcsumea.org
+- Pakistan Business Council / Engineering Development Board cutlery sector study (via PCSUMEA)
