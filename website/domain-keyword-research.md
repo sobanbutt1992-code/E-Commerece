@@ -140,3 +140,9 @@ Butt finalised the website name and domain:
 **Damascus Blade Forge — damascusbladeforge.com**
 
 Registrar check at Porkbun on 2026-12-31: available at $11.81/year, renewal also $11.81. Also available at the same price that day: wazirabadblades.com, damascusforgeworks.com, damascusbladeworks.com, damascusknifeco.com. The domain has not been bought yet; availability and price can change.
+
+## Facebook Page (2026-12-31)
+
+Facebook Page created: **Damascus Blade Forge** (Shopping & retail)
+URL: https://www.facebook.com/profile.php?id=61598191055117
+Bio, username, profile photo and posts not added yet.
