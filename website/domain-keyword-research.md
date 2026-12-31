@@ -133,3 +133,10 @@ Homepage title: Handmade Damascus Knives, Chef Knife Sets, Viking Axes & Swords 
 
 US competitors lead with handmade, real Damascus steel, free/fast US shipping, engraving, returns and clear specs. The site must show: USD prices, shipping cost and delivery time to the USA, customs/duties policy, returns, secure payment, steel type, hardness (HRC), dimensions, handle material, sheath, and real photos/video of forging in Wazirabad. Never claim "Made in USA" for Pakistan-made products.
 
+## Final decision (2026-12-31)
+
+Butt finalised the website name and domain:
+
+**Damascus Blade Forge — damascusbladeforge.com**
+
+Registrar check at Porkbun on 2026-12-31: available at $11.81/year, renewal also $11.81. Also available at the same price that day: wazirabadblades.com, damascusforgeworks.com, damascusbladeworks.com, damascusknifeco.com. The domain has not been bought yet; availability and price can change.
