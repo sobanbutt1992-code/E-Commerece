@@ -1,7 +1,12 @@
-# Wazirabad Knives, Cutlery & Swords — Export Catalogue
+# Damascus Blade Forge — Export Catalogue
 
+**Company:** Damascus Blade Forge
 **Origin:** Wazirabad, Punjab, Pakistan — known as the City of Cutlery
-**Status:** Draft catalogue for export inquiries. Company name, contact details, product photos, prices and MOQs to be added before sending to customers.
+**WhatsApp:** +92 331 6615760
+**Email:** damascusbladeforge@gmail.com
+**Instagram:** @damascus8911
+**Facebook:** https://www.facebook.com/profile.php?id=61598191055117
+**Status:** Catalogue for export inquiries. Prices are on request (no prices listed). Real product photos and MOQs still to be added.
 
 > Prices are quoted on request (FOB / EXW), depending on steel, size, finish, packaging and quantity. Custom designs, private label and OEM orders can be discussed.
 > Items marked "confirm availability" must be checked with the workshop/supplier before quoting a buyer.
