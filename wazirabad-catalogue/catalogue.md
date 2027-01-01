@@ -177,3 +177,8 @@ Note: Sword and dagger import rules differ by country. Buyer must confirm import
 ## Sources used for category list
 - Pakistan Cutlery & Stainless Utensils Manufacturers & Exporters Association (PCSUMEA), Wazirabad — pcsumea.org
 - Pakistan Business Council / Engineering Development Board cutlery sector study (via PCSUMEA)
+
+## Digital catalogue status (2027-01-01)
+- Digital Catalogue: 92 products, 9 categories (Kitchenware & Utensils removed at owner's request), 3 same-product views each (Full view uncropped, Blade/Head detail, Handle detail), material/handle/finish/size per product, Damascus Blade Forge logo watermark, Price on request (no prices listed).
+- Photos are representative styles, not workshop photos yet.
+- Exported file kept in Muse documents as digital-catalogue.html.
